@@ -1,0 +1,190 @@
+:root {
+  --rblue: #3d54af;
+  --rblack: #000000;
+  --rdblue: #1c254b;
+  --rgray: #929296;
+  --rwhite: #e6e6e6;  
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body{
+  font-family: "Cairo", sans-serif;
+  overflow-x: hidden;
+}
+
+*{
+  margin:0;
+  padding:0;
+  clear:both;
+    border-size: border-box;
+}
+
+
+.x{
+  border: 1px solid red;
+
+}
+
+.card-titulo{
+  
+  padding-top:2em;
+  padding-left:5em;
+  padding-bottom:2em;
+  background: #4A4F6E;
+background: linear-gradient(18deg,rgba(74, 79, 110, 1) 0%, rgba(125, 143, 203, 1) 100%);
+}
+.logo-bg svg{
+  position:absolute;
+  top:0; left:0;
+  height:100%;
+}
+.inner-card-titulo{
+  color: var(--rwhite);
+  font-size:5em;
+  line-height:1em;
+}
+
+.inner-card-subtitulo{
+  color: var(--rwhite);
+  font-size:3em;
+  line-height:1em;
+  padding-left:3em
+}
+
+.faixa{
+  margin-top:0.5em;
+  padding: 0.5em;
+  font-size:3em;
+  line-height:1em;
+
+  border-radius: 0 0.5em 0.5em 0 
+}
+
+.bgrblue{
+  background-color:var(--rblue);
+}
+
+.bgrwhite{
+  background-color:var(--rwhite);
+}
+
+.txtrwhite{
+   color: var(--rwhite); 
+}
+
+.txtrblue{
+   color: var(--rblue); 
+}
+
+.subtitulob{
+  color: var(--rblue);
+  font-size:2em;
+  line-height:1em;
+}
+
+.box div{
+  border: 1px solid var(--rblue);
+  margin: 0.5em;
+  padding: 0.5em;
+  border-radius: 1em;
+  
+}
+
+.box div p{
+  display: table-cell;
+  vertical-align: middle;
+}
+
+.logos img{
+  filter: grayscale(1);
+mix-blend-mode: multiply;
+  transition-duration: 0.5s;
+  
+}
+
+.logos img:hover{
+  filter: grayscale(0);
+  mix-blend-mode:none;
+}
+
+.logos2 div{
+
+}
+
+.logos2 img{
+ width:100%;
+mix-blend-mode: multiply;
+  transition-duration: 0.5s;  
+}
+
+.bggradient{
+  background: linear-gradient(45deg, var(--rdblue), var(--rblue));
+  background-attachment:fixed;
+}
+
+.solcard{
+  border-radius: 0.5em;
+}
+
+.solcard span{
+  font-size:2em;
+  font-weight: bold;
+}
+
+.solcard b{
+  font-size:1.5em;
+  font-weight: bold;
+}
+
+.logo{
+  margin-left:2em;
+  margin-top:1.5em;
+  height:7em; 
+  width: 7em;
+  
+}
+
+.anone{
+  color: inherit;
+  text-decoration:none;
+}
+
+.anone:hover{
+  color: inherit;
+}
+
+
+.zoom{
+  overflow:hidden;
+  object-fit: fill;
+}
+
+.zoom img{
+  width:100%;
+  transition-duration: 0.5s;  
+  object-fit: fill;
+}
+
+.zoom:hover{
+  overflow:hidden;
+} 
+
+.zoom:hover img{
+  transform:scale(1.2);
+}
+
+
+.border-5{
+  border-radius: 5em
+}
+
+.icon{
+  transition-duration:0.8s;
+}
+
+.icon:hover{
+  transform:scale(1.2);
+}
